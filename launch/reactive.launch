@@ -1,0 +1,5 @@
+<launch>
+    <node pkg="stage_ros" type="stageros" name="stageros" args="$(find simstage_group5)/worlds/fives.world" output="screen"/>
+    <node pkg="simstage_group5" type="navigation.py" name="navigation_node" output="screen" />
+
+</launch>
